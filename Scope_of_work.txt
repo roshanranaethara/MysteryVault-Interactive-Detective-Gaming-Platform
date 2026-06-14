@@ -1,0 +1,25 @@
+﻿MysteryVault: Interactive Online Detective Gaming Platform
+Scope of Work
+
+Scope of Work
+This document defines what is included and excluded from the MysteryVault platform build for this engagement.
+
+In Scope
+• A homepage introducing the platform and highlighting a featured case.
+• A case selection area where players choose from multiple detective cases.
+• An evidence review area where players examine items related to a case.
+• A clue tracking area where discovered clues are gathered for the player's review.
+• A verdict submission step where players choose the suspect, means, and motive.
+• A result view confirming whether the player's choices were correct.
+• A player account system with registration, login, and a personal profile.
+• A leaderboard showing player rankings based on total score.
+• An administrative area for the MysteryVault team to manage cases, evidence, clues, and player accounts.
+
+Out of Scope
+• Native mobile applications for iOS or Android.
+• Multiplayer or real-time chat between players.
+• Real-money prizes, payments, or purchases.
+• Login through third-party social accounts.
+
+Platform Coverage
+The platform is delivered as a single responsive web application that runs on current desktop and mobile browsers. Layout adapts across mobile, tablet, and desktop screen widths, with no separate codebase required per device type.

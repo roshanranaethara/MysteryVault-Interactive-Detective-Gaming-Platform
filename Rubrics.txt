@@ -1,0 +1,50 @@
+﻿MysteryVault - Rubrics
+
+
+Sno.	| Rubric Description
+----------------------------
+1	| The homepage displays the platform name MysteryVault.
+2	| The homepage displays the tagline "Every Detail Matters."
+3	| The homepage contains a button labeled to start an investigation.
+4	| The homepage displays a preview of a featured case.
+5	| The case selection screen lists at least three detective cases.
+6	| Each case listed on the case selection screen displays a title.
+7	| Each case listed on the case selection screen displays a synopsis.
+8	| Each case listed on the case selection screen displays a difficulty label.
+9	| Each case listed on the case selection screen contains a button to begin the case.
+10	| Selecting a case opens an Evidence Room screen for that case.
+11	| The Evidence Room screen displays at least six evidence items for the selected case.
+12	| Each evidence item in the Evidence Room is represented as an image card.
+13	| Clicking an evidence item opens a detail view for that item.
+14	| The evidence detail view displays a larger image of the evidence item.
+15	| The evidence detail view displays a text description of the evidence item.
+16	| The evidence detail view contains a toggle to mark the item as reviewed.
+17	| The Clue Board screen displays clues unlocked for the current case.
+18	| Each clue on the Clue Board is displayed as a card containing a clue title.
+19	| Each clue card on the Clue Board displays clue text.
+20	| A clue becomes visible on the Clue Board when its linked evidence item is marked as reviewed.
+21	| The Verdict Submission screen contains a dropdown to select the suspect.
+22	| The Verdict Submission screen contains a dropdown to select the means.
+23	| The Verdict Submission screen contains a dropdown to select the motive.
+24	| Submitting a verdict locks the case for that player.
+25	| After verdict submission, a result screen indicates whether the suspect selection was correct.
+26	| After verdict submission, a result screen indicates whether the means selection was correct.
+27	| After verdict submission, a result screen indicates whether the motive selection was correct.
+28	| The platform calculates a numeric score for each completed case.
+29	| Player passwords are stored as bcrypt hashes rather than plain text.
+30	| A registered player can log in to the platform.
+31	| A registered player can log out of the platform.
+32	| The player profile page displays the player's total score across all completed cases.
+33	| The player profile page lists the titles of completed cases.
+34	| The leaderboard screen lists players ranked by total score in descending order.
+35	| Each leaderboard row displays a rank number, username, and total score.
+36	| The leaderboard updates the displayed ranking after a verdict submission without a full page reload.
+37	| The leaderboard table is paginated at 20 entries per page.
+38	| The admin panel is accessible only to accounts with an admin role flag set to true.
+39	| An admin user can create a new case by entering a title, synopsis, difficulty label, and correct verdict.
+40	| An admin user can add an evidence item to a case with an uploaded image and a text description.
+41	| An admin user can delete existing cases, evidence items, or clues.
+42	| An admin user can view a table listing all registered players with their total scores.
+43	| The database schema includes a table for users, cases, evidence, clues, and verdicts.
+44	| The application layout renders evidence items in a three-column grid at a width of 1024 pixels or greater.
+45	| A non-admin account is denied access to the admin panel routes.

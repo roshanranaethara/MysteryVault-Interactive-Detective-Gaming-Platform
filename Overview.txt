@@ -1,0 +1,23 @@
+﻿MysteryVault: Interactive Online Detective Gaming Platform
+Project Overview
+
+Overview
+MysteryVault is an online detective gaming platform that gives players an immersive case-solving experience. Players step into the role of an investigator, review evidence, uncover clues, and reach a final verdict on a criminal case.
+The product is aimed at players who enjoy mystery, puzzle, and strategy games and who want a casual yet intellectually engaging activity they can return to. Players can play individual cases at their own pace and compare their results with other players through a shared leaderboard.
+The platform combines narrative-driven case content with structured gameplay steps: case selection, evidence review, clue discovery, and verdict submission. A leaderboard gives the experience a competitive layer, encouraging players to return and improve their standing.
+
+Product Summary
+MysteryVault delivers a browser-based detective game in which each case presents a self-contained mystery. Players examine a fixed set of evidence items, track clues that unlock as evidence is reviewed, and conclude the case by selecting the suspect, the means, and the motive. The platform launches with three playable cases and a shared leaderboard that ranks players by total score.
+
+Target Audience
+• Casual players who enjoy short, self-contained puzzle and mystery sessions.
+• Players who use both desktop and mobile browsers and expect the experience to work on either.
+• Returning players motivated by tracking their score and comparing their ranking with others on the leaderboard.
+
+Core Functionality
+• Case selection from a library of detective cases, each with its own synopsis and difficulty level.
+• Evidence review through an Evidence Room presenting items as image cards with descriptions.
+• Clue discovery through a Clue Board that unlocks clues as related evidence is reviewed.
+• Verdict submission where the player selects the suspect, means, and motive for a case.
+• Scoring based on verdict accuracy and evidence reviewed, reflected on player profiles and the leaderboard.
+• An administrative area for the MysteryVault team to manage cases, evidence, clues, and player accounts.
